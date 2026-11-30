@@ -1,0 +1,10 @@
+# Keep scikit-learn aligned with the version used to serialize Revania's model.
+scikit-learn==1.8.0
+joblib==1.5.3
+fastapi==0.128.2
+uvicorn[standard]==0.48.0
+pydantic==2.13.5
+python-dotenv>=1.0,<2.0
+google-genai>=1.0,<2.0
+httpx>=0.28,<1.0
+pytest>=8.0,<10.0

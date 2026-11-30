@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+dataset_stok_istana_jaya.xlsx

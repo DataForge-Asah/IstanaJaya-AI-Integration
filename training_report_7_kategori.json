@@ -1,0 +1,31 @@
+{
+  "training_rows": 182,
+  "original_inventory_rows": 158,
+  "synthetic_augmentation_rows": 24,
+  "class_counts": {
+    "Cat": 36,
+    "Kran Air": 34,
+    "Kuas": 34,
+    "Lem": 25,
+    "Bola Lampu": 19,
+    "Meteran": 17,
+    "Pipa": 17
+  },
+  "best_C": 10.0,
+  "group_cv_mean_metrics": {
+    "accuracy": 0.9944444444444445,
+    "precision_macro": 0.9964285714285713,
+    "recall_macro": 0.9904761904761905,
+    "f1_macro": 0.9923809523809524
+  },
+  "classes": [
+    "Bola Lampu",
+    "Cat",
+    "Kran Air",
+    "Kuas",
+    "Lem",
+    "Meteran",
+    "Pipa"
+  ],
+  "warning": "Lem contains one real inventory item and 24 synthetic augmentation examples. The group-CV result is not independent external validation of Lem. Collect more real, PIC-verified Lem product names before making production claims."
+}
