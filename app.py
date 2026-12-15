@@ -57,11 +57,11 @@ OUT_OF_SCOPE_TERMS = {"lemari"}
 from preprocessing import bersihkan_teks  # noqa: E402
 
 # Single source of truth for the Gemini model and adapter.
+import gemini_ai  # noqa: E402
 from gemini_ai import (  # noqa: E402
     GEMINI_MODEL,
     GeminiConfigurationError,
     GeminiGenerationError,
-    generate_deskripsi_barang,
 )
 
 
@@ -95,6 +95,13 @@ class GenerateDescriptionRequest(BaseModel):
     satuan: str | None = Field(default=None, max_length=30)
     merek: str | None = Field(default=None, max_length=100)
     tipe: str | None = Field(default=None, max_length=100)
+
+
+class ExtractReceiptRequest(BaseModel):
+    image_base64: str | None = Field(default=None, max_length=15_000_000)
+    mime: str | None = Field(default=None, max_length=50)
+    text: str | None = Field(default=None, max_length=50_000)
+    categories: list[str] | None = Field(default=None, max_length=100)
 
 
 # ============================================================
@@ -265,7 +272,7 @@ def generate_description(
         )
 
     try:
-        description = generate_deskripsi_barang(
+        description = gemini_ai.generate_deskripsi_barang(
             nama_barang=nama_barang,
             merek=payload.merek,
             kategori=payload.kategori,
@@ -309,5 +316,68 @@ def generate_description(
 
 
 # ============================================================
-# 9. END OF UNIFIED AI SERVICE
+# 9. ENDPOINT: RECEIPT / INVOICE EXTRACTION (GEMINI VISION)
+# ============================================================
+
+@app.post("/extract-receipt")
+def extract_receipt(
+    payload: ExtractReceiptRequest,
+) -> dict[str, Any]:
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+
+    if not api_key:
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "GEMINI_API_KEY belum diatur "
+                "pada file .env layanan AI."
+            ),
+        )
+
+    if not (payload.image_base64 and payload.image_base64.strip()) and not (
+        payload.text and payload.text.strip()
+    ):
+        raise HTTPException(
+            status_code=422,
+            detail="Foto faktur atau teks faktur wajib diisi.",
+        )
+
+    try:
+        return gemini_ai.extract_receipt_with_gemini(
+            image_base64=payload.image_base64,
+            mime_type=payload.mime,
+            text=payload.text,
+            categories=payload.categories,
+        )
+
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=422,
+            detail=str(exc),
+        ) from exc
+
+    except GeminiConfigurationError as exc:
+        raise HTTPException(
+            status_code=503,
+            detail=str(exc),
+        ) from exc
+
+    except GeminiGenerationError as exc:
+        raise HTTPException(
+            status_code=502,
+            detail=str(exc),
+        ) from exc
+
+    except Exception as exc:
+        raise HTTPException(
+            status_code=502,
+            detail=(
+                "Generative AI gagal membaca faktur. "
+                "Periksa koneksi dan konfigurasi Gemini."
+            ),
+        ) from exc
+
+
+# ============================================================
+# 10. END OF UNIFIED AI SERVICE
 # ============================================================

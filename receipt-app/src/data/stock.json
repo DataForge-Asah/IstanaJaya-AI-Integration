@@ -1,0 +1,950 @@
+[
+ {
+  "kode": "00001415",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 5 W",
+  "kategori": "Bola Lampu",
+  "qty": 203
+ },
+ {
+  "kode": "00001416",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 20 W",
+  "kategori": "Bola Lampu",
+  "qty": 93
+ },
+ {
+  "kode": "00001417",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 15 W",
+  "kategori": "Bola Lampu",
+  "qty": 100
+ },
+ {
+  "kode": "00001710",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 10 W",
+  "kategori": "Bola Lampu",
+  "qty": 141
+ },
+ {
+  "kode": "00001711",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 30 W",
+  "kategori": "Bola Lampu",
+  "qty": 59
+ },
+ {
+  "kode": "00001712",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 40 W",
+  "kategori": "Bola Lampu",
+  "qty": 7
+ },
+ {
+  "kode": "00001713",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 50 W",
+  "kategori": "Bola Lampu",
+  "qty": 28
+ },
+ {
+  "kode": "00002254",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 12W",
+  "kategori": "Bola Lampu",
+  "qty": 24
+ },
+ {
+  "kode": "00002257",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 50W",
+  "kategori": "Bola Lampu",
+  "qty": 33
+ },
+ {
+  "kode": "00002258",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 18W",
+  "kategori": "Bola Lampu",
+  "qty": 45
+ },
+ {
+  "kode": "00002259",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 6W",
+  "kategori": "Bola Lampu",
+  "qty": 15
+ },
+ {
+  "kode": "00002276",
+  "nama_barang": "LAMPU STARLUX EXO 5W",
+  "kategori": "Bola Lampu",
+  "qty": 64
+ },
+ {
+  "kode": "00002277",
+  "nama_barang": "LAMPU STARLUX EXO 10W",
+  "kategori": "Bola Lampu",
+  "qty": 87
+ },
+ {
+  "kode": "00002278",
+  "nama_barang": "LAMPU STARLUX EXO 15W",
+  "kategori": "Bola Lampu",
+  "qty": 98
+ },
+ {
+  "kode": "00002279",
+  "nama_barang": "LAMPU STARLUX EXO 40W",
+  "kategori": "Bola Lampu",
+  "qty": 8
+ },
+ {
+  "kode": "00002281",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 40W",
+  "kategori": "Bola Lampu",
+  "qty": 43
+ },
+ {
+  "kode": "00002321",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 30W",
+  "kategori": "Bola Lampu",
+  "qty": 27
+ },
+ {
+  "kode": "00002322",
+  "nama_barang": "LAMPU HANNOCHS SUPRA 22W",
+  "kategori": "Bola Lampu",
+  "qty": 30
+ },
+ {
+  "kode": "00002791",
+  "nama_barang": "BOLA LAMPU STARLUX EXO 60 W",
+  "kategori": "Bola Lampu",
+  "qty": 20
+ },
+ {
+  "kode": "00000441",
+  "nama_barang": "CAT EVALUX 23 KG",
+  "kategori": "Cat",
+  "qty": 3
+ },
+ {
+  "kode": "00000442",
+  "nama_barang": "CAT EVALUX 4,6 KG",
+  "kategori": "Cat",
+  "qty": 9
+ },
+ {
+  "kode": "00000823",
+  "nama_barang": "CAT MINYAK YOKO",
+  "kategori": "Cat",
+  "qty": 6
+ },
+ {
+  "kode": "00000825",
+  "nama_barang": "CAT AVIAN SYNTHETIC 1 KG",
+  "kategori": "Cat",
+  "qty": 3
+ },
+ {
+  "kode": "00001088",
+  "nama_barang": "CAT ARIES kambing SW 5kg",
+  "kategori": "Cat",
+  "qty": 12
+ },
+ {
+  "kode": "00001106",
+  "nama_barang": "CAT AVIAN 100 CC SB,SW,652,301",
+  "kategori": "Cat",
+  "qty": 15
+ },
+ {
+  "kode": "00001215",
+  "nama_barang": "CAT ARIES GOLD 18 KG",
+  "kategori": "Cat",
+  "qty": 0
+ },
+ {
+  "kode": "00001425",
+  "nama_barang": "CAT NICE PAINT 5 KG",
+  "kategori": "Cat",
+  "qty": 3
+ },
+ {
+  "kode": "00001481",
+  "nama_barang": "CAT KAYU & BESI ELOVA 0,9 KG",
+  "kategori": "Cat",
+  "qty": 49
+ },
+ {
+  "kode": "00001905",
+  "nama_barang": "CAT MINYAK ELOVA 100 CC",
+  "kategori": "Cat",
+  "qty": 20
+ },
+ {
+  "kode": "00001906",
+  "nama_barang": "CAT MINYAK ELOVA 100 CC SILVER",
+  "kategori": "Cat",
+  "qty": 7
+ },
+ {
+  "kode": "00002007",
+  "nama_barang": "CAT AVIAN CLING 1 L",
+  "kategori": "Cat",
+  "qty": 37
+ },
+ {
+  "kode": "00002026",
+  "nama_barang": "CAT ARIES GOLD 1 KG",
+  "kategori": "Cat",
+  "qty": 4
+ },
+ {
+  "kode": "00002049",
+  "nama_barang": "CAT EVALUX GYPSUM 5KG",
+  "kategori": "Cat",
+  "qty": 6
+ },
+ {
+  "kode": "00002050",
+  "nama_barang": "CAT EVALUX GYPSUM 25KG",
+  "kategori": "Cat",
+  "qty": 2
+ },
+ {
+  "kode": "00002081",
+  "nama_barang": "CAT ARIES GOLD 1KG",
+  "kategori": "Cat",
+  "qty": 6
+ },
+ {
+  "kode": "00002084",
+  "nama_barang": "CAT NIPPON EASYCOAT 18KG",
+  "kategori": "Cat",
+  "qty": 10
+ },
+ {
+  "kode": "00002112",
+  "nama_barang": "CAT AVIAN KECIL 100CC",
+  "kategori": "Cat",
+  "qty": 7
+ },
+ {
+  "kode": "00002113",
+  "nama_barang": "CAT AVIAN CLING 43 1KG",
+  "kategori": "Cat",
+  "qty": 5
+ },
+ {
+  "kode": "00002157",
+  "nama_barang": "CAT EVALUX 5KG",
+  "kategori": "Cat",
+  "qty": 36
+ },
+ {
+  "kode": "00002158",
+  "nama_barang": "CAT EVALUX 25KG",
+  "kategori": "Cat",
+  "qty": 5
+ },
+ {
+  "kode": "00002159",
+  "nama_barang": "CAT ELOVA 100CC",
+  "kategori": "Cat",
+  "qty": 15
+ },
+ {
+  "kode": "00002162",
+  "nama_barang": "CAT ARIES EMULSION KAMBING 5KG",
+  "kategori": "Cat",
+  "qty": 5
+ },
+ {
+  "kode": "00002163",
+  "nama_barang": "CAT AVIAN SYNTHETIC 100CC",
+  "kategori": "Cat",
+  "qty": 59
+ },
+ {
+  "kode": "00002402",
+  "nama_barang": "CAT ELOVA 0,9 Kg WHITE DOFF 12",
+  "kategori": "Cat",
+  "qty": 16
+ },
+ {
+  "kode": "00002404",
+  "nama_barang": "CAT AVIANG BLING 712 4,5Kg",
+  "kategori": "Cat",
+  "qty": 7
+ },
+ {
+  "kode": "00002405",
+  "nama_barang": "CAT AVIAN BLING 723 4,5Kg",
+  "kategori": "Cat",
+  "qty": 1
+ },
+ {
+  "kode": "00002406",
+  "nama_barang": "CAT AVIAN BLING 724 4,5Kg",
+  "kategori": "Cat",
+  "qty": 8
+ },
+ {
+  "kode": "00002407",
+  "nama_barang": "CAT AVIAN CLING 17 0,85 Lt",
+  "kategori": "Cat",
+  "qty": 1
+ },
+ {
+  "kode": "00002408",
+  "nama_barang": "CAT AVIAN CLING 38 0,85Lt",
+  "kategori": "Cat",
+  "qty": 7
+ },
+ {
+  "kode": "00002409",
+  "nama_barang": "CAT AVIAN CLING SW 0,85Lt",
+  "kategori": "Cat",
+  "qty": 1
+ },
+ {
+  "kode": "00002416",
+  "nama_barang": "CAT NICE PAINT 4 Kg",
+  "kategori": "Cat",
+  "qty": 10
+ },
+ {
+  "kode": "00002421",
+  "nama_barang": "CAT ELOVA 0,9 Kg WHITW DOFF",
+  "kategori": "Cat",
+  "qty": 4
+ },
+ {
+  "kode": "00002425",
+  "nama_barang": "CAT NIPPON Q-LUC 4,5 Kg",
+  "kategori": "Cat",
+  "qty": 3
+ },
+ {
+  "kode": "00002449",
+  "nama_barang": "CAT KIMEX 4,5 Kg",
+  "kategori": "Cat",
+  "qty": 13
+ },
+ {
+  "kode": "00002693",
+  "nama_barang": "CAT KUDA TERBANG 0,1 L",
+  "kategori": "Cat",
+  "qty": 6
+ },
+ {
+  "kode": "00000136",
+  "nama_barang": "KRAN BOLA SOLIGEN D-03 1/2",
+  "kategori": "Kran Air",
+  "qty": 1
+ },
+ {
+  "kode": "00000378",
+  "nama_barang": "KRAN CABANG SOLIGEN S10",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00000443",
+  "nama_barang": "KRAN ANGSA CAB",
+  "kategori": "Kran Air",
+  "qty": 3
+ },
+ {
+  "kode": "00000697",
+  "nama_barang": "KRAN BOLA SOLIGEN 3/4",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00001050",
+  "nama_barang": "KRAN BESI ONDA PJG 1/2",
+  "kategori": "Kran Air",
+  "qty": 1
+ },
+ {
+  "kode": "00001153",
+  "nama_barang": "KRAN ANGSA ETALIA STAINLESS",
+  "kategori": "Kran Air",
+  "qty": 11
+ },
+ {
+  "kode": "00001233",
+  "nama_barang": "KRAN CABANG ISCO",
+  "kategori": "Kran Air",
+  "qty": 3
+ },
+ {
+  "kode": "00001344",
+  "nama_barang": "KRAN ANGSA FIVE STARS",
+  "kategori": "Kran Air",
+  "qty": 1
+ },
+ {
+  "kode": "00001479",
+  "nama_barang": "KRAN BCS RYUICHI",
+  "kategori": "Kran Air",
+  "qty": 0
+ },
+ {
+  "kode": "00001692",
+  "nama_barang": "KRAN ANGSA FLEKSIBEL SPOT",
+  "kategori": "Kran Air",
+  "qty": 1
+ },
+ {
+  "kode": "00001902",
+  "nama_barang": "KRAN ANGSA CISAL",
+  "kategori": "Kran Air",
+  "qty": 3
+ },
+ {
+  "kode": "00001946",
+  "nama_barang": "KRAN BESI CAB 1/2",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00001947",
+  "nama_barang": "KRAN BESI CAB 3/4",
+  "kategori": "Kran Air",
+  "qty": 4
+ },
+ {
+  "kode": "00001949",
+  "nama_barang": "KRAN BESI VIPER 3/4",
+  "kategori": "Kran Air",
+  "qty": 4
+ },
+ {
+  "kode": "00002147",
+  "nama_barang": "KRAN CAB DRAT KUNINGAN",
+  "kategori": "Kran Air",
+  "qty": 34
+ },
+ {
+  "kode": "00002177",
+  "nama_barang": "KRAN ANGSA FLEKS KOREI",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00002245",
+  "nama_barang": "KRAN CABANG KYOTO 02",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00002247",
+  "nama_barang": "KRAN ANGSA 304 STAINLESS",
+  "kategori": "Kran Air",
+  "qty": 3
+ },
+ {
+  "kode": "00002298",
+  "nama_barang": "KRAN BESI BC ONDA 1/2\"",
+  "kategori": "Kran Air",
+  "qty": 5
+ },
+ {
+  "kode": "00002329",
+  "nama_barang": "KRAN ANGSA ENGKOL STAINLESS IS",
+  "kategori": "Kran Air",
+  "qty": 2
+ },
+ {
+  "kode": "00002371",
+  "nama_barang": "KRAN CABANG PVC YAHOMURA",
+  "kategori": "Kran Air",
+  "qty": 5
+ },
+ {
+  "kode": "00002384",
+  "nama_barang": "KRAN AIR ARCEL LX-1030 3/4",
+  "kategori": "Kran Air",
+  "qty": 18
+ },
+ {
+  "kode": "00002429",
+  "nama_barang": "KRAN CABANG PVC FTA",
+  "kategori": "Kran Air",
+  "qty": 10
+ },
+ {
+  "kode": "00002430",
+  "nama_barang": "KRAN CABANG BESI SCS",
+  "kategori": "Kran Air",
+  "qty": 10
+ },
+ {
+  "kode": "00002444",
+  "nama_barang": "KRAN AIR STAINLES ONO 8053",
+  "kategori": "Kran Air",
+  "qty": 4
+ },
+ {
+  "kode": "00002445",
+  "nama_barang": "KRAN AIR STAINLES ONO 8052",
+  "kategori": "Kran Air",
+  "qty": 4
+ },
+ {
+  "kode": "00002461",
+  "nama_barang": "KRAN AIR HOME CARE 1/2 Inc",
+  "kategori": "Kran Air",
+  "qty": 23
+ },
+ {
+  "kode": "00002545",
+  "nama_barang": "KRAN BESI VSM 1/2",
+  "kategori": "Kran Air",
+  "qty": 10
+ },
+ {
+  "kode": "00002557",
+  "nama_barang": "KRAN AIR PVC HOME CARE 3/4\"",
+  "kategori": "Kran Air",
+  "qty": 21
+ },
+ {
+  "kode": "00002630",
+  "nama_barang": "KRAN AIR LOTUS WARNA",
+  "kategori": "Kran Air",
+  "qty": 21
+ },
+ {
+  "kode": "00002631",
+  "nama_barang": "KRAN AIR LOTUS PUTAR",
+  "kategori": "Kran Air",
+  "qty": 10
+ },
+ {
+  "kode": "00002669",
+  "nama_barang": "KRAN BESI 1/2 HOME CARE",
+  "kategori": "Kran Air",
+  "qty": 3
+ },
+ {
+  "kode": "00002670",
+  "nama_barang": "KRAN AIR LESSO 1/2",
+  "kategori": "Kran Air",
+  "qty": 29
+ },
+ {
+  "kode": "00002671",
+  "nama_barang": "KRAN AIR LESSO 3/4",
+  "kategori": "Kran Air",
+  "qty": 19
+ },
+ {
+  "kode": "00000208",
+  "nama_barang": "KUAS BAGUS 2 1/2",
+  "kategori": "Kuas",
+  "qty": 12
+ },
+ {
+  "kode": "00000209",
+  "nama_barang": "KUAS BAGUS 3\"",
+  "kategori": "Kuas",
+  "qty": 14
+ },
+ {
+  "kode": "00000210",
+  "nama_barang": "KUAS BAGUS 4\"",
+  "kategori": "Kuas",
+  "qty": 4
+ },
+ {
+  "kode": "00000211",
+  "nama_barang": "KUAS BAGUS 5\"",
+  "kategori": "Kuas",
+  "qty": 13
+ },
+ {
+  "kode": "00000217",
+  "nama_barang": "KUAS CROCODILE 1\"",
+  "kategori": "Kuas",
+  "qty": 3
+ },
+ {
+  "kode": "00000218",
+  "nama_barang": "KUAS CROCODILE 1 1/2\"",
+  "kategori": "Kuas",
+  "qty": 2
+ },
+ {
+  "kode": "00000219",
+  "nama_barang": "KUAS CROCODILE 2\"",
+  "kategori": "Kuas",
+  "qty": 9
+ },
+ {
+  "kode": "00000220",
+  "nama_barang": "KUAS CROCODILE 2 1/2\"",
+  "kategori": "Kuas",
+  "qty": 8
+ },
+ {
+  "kode": "00000221",
+  "nama_barang": "KUAS CROCODILE 3\"",
+  "kategori": "Kuas",
+  "qty": 0
+ },
+ {
+  "kode": "00000222",
+  "nama_barang": "KUAS CROCODILE 4\"",
+  "kategori": "Kuas",
+  "qty": 1
+ },
+ {
+  "kode": "00000842",
+  "nama_barang": "KUAS BAGUS 2\"",
+  "kategori": "Kuas",
+  "qty": 0
+ },
+ {
+  "kode": "00000848",
+  "nama_barang": "KUAS BAGUS 1 1/2",
+  "kategori": "Kuas",
+  "qty": 2
+ },
+ {
+  "kode": "00000935",
+  "nama_barang": "KUAS CAT 1\" BRUSH KING",
+  "kategori": "Kuas",
+  "qty": 42
+ },
+ {
+  "kode": "00000937",
+  "nama_barang": "KUAS CAT 2\" BRUSH KING",
+  "kategori": "Kuas",
+  "qty": 8
+ },
+ {
+  "kode": "00000938",
+  "nama_barang": "KUAS CAT 2 1/2\" BRUSH KING",
+  "kategori": "Kuas",
+  "qty": 34
+ },
+ {
+  "kode": "00000939",
+  "nama_barang": "KUAS CAT 3\" BRUSH KING",
+  "kategori": "Kuas",
+  "qty": 4
+ },
+ {
+  "kode": "00000940",
+  "nama_barang": "KUAS CAT 4\" BRUSH KING HIJAU",
+  "kategori": "Kuas",
+  "qty": 5
+ },
+ {
+  "kode": "00001342",
+  "nama_barang": "KUAS 1\" XCELLENT",
+  "kategori": "Kuas",
+  "qty": 44
+ },
+ {
+  "kode": "00001343",
+  "nama_barang": "KUAS 1 1/2\" XCELLENT",
+  "kategori": "Kuas",
+  "qty": 9
+ },
+ {
+  "kode": "00001353",
+  "nama_barang": "KUAS 4\" XCELLENT",
+  "kategori": "Kuas",
+  "qty": 6
+ },
+ {
+  "kode": "00001450",
+  "nama_barang": "KUAS CAT HOME CARE 1\"",
+  "kategori": "Kuas",
+  "qty": 8
+ },
+ {
+  "kode": "00001613",
+  "nama_barang": "KUAS 3 XCELLENT",
+  "kategori": "Kuas",
+  "qty": 15
+ },
+ {
+  "kode": "00001614",
+  "nama_barang": "KUAS 4 XCELLENT",
+  "kategori": "Kuas",
+  "qty": 7
+ },
+ {
+  "kode": "00001708",
+  "nama_barang": "KUAS BRUSH KING 1.5\"",
+  "kategori": "Kuas",
+  "qty": 19
+ },
+ {
+  "kode": "00002115",
+  "nama_barang": "KUAS CROCODILE 1\"",
+  "kategori": "Kuas",
+  "qty": 21
+ },
+ {
+  "kode": "00002116",
+  "nama_barang": "KUAS CROCODILE 2\"",
+  "kategori": "Kuas",
+  "qty": 20
+ },
+ {
+  "kode": "00002118",
+  "nama_barang": "KUAS CROCODILE 2.5\"",
+  "kategori": "Kuas",
+  "qty": 23
+ },
+ {
+  "kode": "00002119",
+  "nama_barang": "KUAS CROCODILE 3\"",
+  "kategori": "Kuas",
+  "qty": 21
+ },
+ {
+  "kode": "00002120",
+  "nama_barang": "KUAS CROCODILE 5\"",
+  "kategori": "Kuas",
+  "qty": 29
+ },
+ {
+  "kode": "00002549",
+  "nama_barang": "KUAS CAT LUNOX 1 1/2",
+  "kategori": "Kuas",
+  "qty": 30
+ },
+ {
+  "kode": "00002551",
+  "nama_barang": "KUAS CAT RB 1 1/2",
+  "kategori": "Kuas",
+  "qty": 35
+ },
+ {
+  "kode": "00002552",
+  "nama_barang": "KUAS CAT RB 2\"",
+  "kategori": "Kuas",
+  "qty": 34
+ },
+ {
+  "kode": "00002553",
+  "nama_barang": "KUAS CAT RB 2 1/2",
+  "kategori": "Kuas",
+  "qty": 32
+ },
+ {
+  "kode": "00002554",
+  "nama_barang": "KUAS CAT RB 3\"",
+  "kategori": "Kuas",
+  "qty": 34
+ },
+ {
+  "kode": "00001072",
+  "nama_barang": "LEM PIPA TETES RUGLUE 60 GR",
+  "kategori": "Lem",
+  "qty": 8
+ },
+ {
+  "kode": "00000204",
+  "nama_barang": "METERAN CLASIO 7,5M",
+  "kategori": "Meteran",
+  "qty": 3
+ },
+ {
+  "kode": "00001041",
+  "nama_barang": "METERAN MASARO 3 M",
+  "kategori": "Meteran",
+  "qty": 0
+ },
+ {
+  "kode": "00001042",
+  "nama_barang": "METERAN MASARO 5 M",
+  "kategori": "Meteran",
+  "qty": 0
+ },
+ {
+  "kode": "00001200",
+  "nama_barang": "METERAN ONDA 5 M",
+  "kategori": "Meteran",
+  "qty": 5
+ },
+ {
+  "kode": "00001252",
+  "nama_barang": "METERAN ESSEN 5 M",
+  "kategori": "Meteran",
+  "qty": 1
+ },
+ {
+  "kode": "00001253",
+  "nama_barang": "METERAN AMERICAN TOOL 5M",
+  "kategori": "Meteran",
+  "qty": 1
+ },
+ {
+  "kode": "00001393",
+  "nama_barang": "METERAN RUSH 3 M",
+  "kategori": "Meteran",
+  "qty": 0
+ },
+ {
+  "kode": "00001394",
+  "nama_barang": "METERAN RUSH 5 M",
+  "kategori": "Meteran",
+  "qty": 0
+ },
+ {
+  "kode": "00001395",
+  "nama_barang": "METERAN CPT NATIONAL 3 M",
+  "kategori": "Meteran",
+  "qty": 0
+ },
+ {
+  "kode": "00001396",
+  "nama_barang": "METERAN CPT NATIONAL 5 M",
+  "kategori": "Meteran",
+  "qty": 2
+ },
+ {
+  "kode": "00001893",
+  "nama_barang": "METERAN KOKON 5 M",
+  "kategori": "Meteran",
+  "qty": 6
+ },
+ {
+  "kode": "00001930",
+  "nama_barang": "METERAN KOKON 3 M",
+  "kategori": "Meteran",
+  "qty": 3
+ },
+ {
+  "kode": "00002202",
+  "nama_barang": "METERAN ONDA 5MTR",
+  "kategori": "Meteran",
+  "qty": 32
+ },
+ {
+  "kode": "00002234",
+  "nama_barang": "METERAN CAP MATA 5 MTR",
+  "kategori": "Meteran",
+  "qty": 7
+ },
+ {
+  "kode": "00002235",
+  "nama_barang": "METERAN CAP MATA 7 MTR",
+  "kategori": "Meteran",
+  "qty": 5
+ },
+ {
+  "kode": "00002411",
+  "nama_barang": "METERAN KODAI 3 MT",
+  "kategori": "Meteran",
+  "qty": 20
+ },
+ {
+  "kode": "00002412",
+  "nama_barang": "METERAN KODAI 5 MT",
+  "kategori": "Meteran",
+  "qty": 20
+ },
+ {
+  "kode": "00000400",
+  "nama_barang": "PIPA INDRASARI 1/2",
+  "kategori": "Pipa",
+  "qty": 0
+ },
+ {
+  "kode": "00000401",
+  "nama_barang": "PIPA INDRASARI 3/4",
+  "kategori": "Pipa",
+  "qty": 0
+ },
+ {
+  "kode": "00000403",
+  "nama_barang": "PIPA ECON PUTIH 1\"",
+  "kategori": "Pipa",
+  "qty": 12
+ },
+ {
+  "kode": "00000404",
+  "nama_barang": "PIPA LISTRIK BROMO 5/8",
+  "kategori": "Pipa",
+  "qty": 8
+ },
+ {
+  "kode": "00001091",
+  "nama_barang": "PIPA INDRASARI 3\"",
+  "kategori": "Pipa",
+  "qty": 0
+ },
+ {
+  "kode": "00001167",
+  "nama_barang": "PIPA INDRASARI 2\"",
+  "kategori": "Pipa",
+  "qty": 54
+ },
+ {
+  "kode": "00001528",
+  "nama_barang": "PIPA ECON PUTIH 1/2",
+  "kategori": "Pipa",
+  "qty": 27
+ },
+ {
+  "kode": "00001529",
+  "nama_barang": "PIPA ECON PUTIH 3/4",
+  "kategori": "Pipa",
+  "qty": 19
+ },
+ {
+  "kode": "00001530",
+  "nama_barang": "PIPA ECON PUTIH 2",
+  "kategori": "Pipa",
+  "qty": 1
+ },
+ {
+  "kode": "00001531",
+  "nama_barang": "PIPA ECON PUTIH 3",
+  "kategori": "Pipa",
+  "qty": 5
+ },
+ {
+  "kode": "00001669",
+  "nama_barang": "PIPA ECON LISTRIK 5/8",
+  "kategori": "Pipa",
+  "qty": 36
+ },
+ {
+  "kode": "00001816",
+  "nama_barang": "PIPA INDRASARI 1 1/4",
+  "kategori": "Pipa",
+  "qty": 0
+ },
+ {
+  "kode": "00001880",
+  "nama_barang": "PIPA INDRASARI 1 1/2",
+  "kategori": "Pipa",
+  "qty": 0
+ },
+ {
+  "kode": "00002167",
+  "nama_barang": "PIPA INDRASARI 1/2",
+  "kategori": "Pipa",
+  "qty": 41
+ },
+ {
+  "kode": "00002168",
+  "nama_barang": "PIPA INDRASARI 3/4",
+  "kategori": "Pipa",
+  "qty": 65
+ },
+ {
+  "kode": "00002244",
+  "nama_barang": "PIPA LISTRIK FINNLON PUTIH 3",
+  "kategori": "Pipa",
+  "qty": 15
+ },
+ {
+  "kode": "00002483",
+  "nama_barang": "PIPA FITALON 3\"",
+  "kategori": "Pipa",
+  "qty": 8
+ }
+]

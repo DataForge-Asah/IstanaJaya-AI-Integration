@@ -1,5 +1,8 @@
 # Catatan model Machine Learning 7 kategori — Istana Jaya
 
+perintah Running program AI = 
+.venv/bin/uvicorn app:app --host 127.0.0.1 --port 8001 --reload
+
 ## Perubahan dataset
 
 Dataset inventaris operasional tetap berisi 158 barang asli. Sheet `dataset_klasifikasi` sekarang berisi 182 baris untuk training: 158 data asli (termasuk satu produk Lem) dan 24 contoh augmentasi sintetis untuk kategori Lem. Contoh sintetis tersedia secara terpisah pada sheet `augmentasi_lem` dan diberi `sumber=augmentasi_sintetis`. Contoh ini bukan transaksi atau stok aktual toko.

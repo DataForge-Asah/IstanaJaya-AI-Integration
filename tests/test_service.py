@@ -95,4 +95,77 @@ def test_generate_description_returns_laravel_contract(monkeypatch):
     )
     assert response.status_code == 200
     assert response.json()["deskripsi"].startswith("Lampu LED")
-    assert response.json()["model_name"] == "gemini-2.5-flash"
+    assert response.json()["model_name"] == gemini_ai.GEMINI_MODEL
+
+
+def test_extract_receipt_requires_api_key_when_missing(monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    response = client.post(
+        "/extract-receipt",
+        json={"text": "BOLA LAMPU LED 12W 5 PCS"},
+    )
+    assert response.status_code == 503
+
+
+def test_extract_receipt_requires_image_or_text(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key-not-real")
+    response = client.post("/extract-receipt", json={"text": "   "})
+    assert response.status_code == 422
+
+
+def test_extract_receipt_rejects_invalid_base64(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key-not-real")
+    response = client.post(
+        "/extract-receipt",
+        json={"image_base64": "not-valid-base64!!!", "mime": "image/jpeg"},
+    )
+    assert response.status_code == 422
+
+
+def test_extract_receipt_returns_structured_contract(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key-not-real")
+    import gemini_ai
+
+    monkeypatch.setattr(
+        gemini_ai,
+        "extract_receipt_with_gemini",
+        lambda **kwargs: {
+            "doc_type": "pembelian_supplier",
+            "receipt_origin": "luar_toko",
+            "stock_direction": "IN",
+            "supplier": "Makmur Jaya Listrik",
+            "invoice_number": "INV-2026-001",
+            "date": "2026-12-14",
+            "printed_total": 150000,
+            "total_qty": 10,
+            "model_name": gemini_ai.GEMINI_MODEL,
+            "items": [
+                {
+                    "name": "BOLA LAMPU LED 12W",
+                    "model_code": "12W",
+                    "category": "Bola Lampu",
+                    "qty": 10,
+                    "unit": "PCS",
+                    "unit_price": 15000,
+                    "discount_percent": 0,
+                    "line_total": 150000,
+                    "handwritten_note": "",
+                    "uncertain": False,
+                }
+            ],
+        },
+    )
+
+    response = client.post(
+        "/extract-receipt",
+        json={"text": "Faktur Makmur Jaya INV-2026-001\nBOLA LAMPU LED 12W 10 PCS 15000"},
+    )
+    assert response.status_code == 200
+    data = response.json()
+    assert data["doc_type"] == "pembelian_supplier"
+    assert data["receipt_origin"] == "luar_toko"
+    assert data["stock_direction"] == "IN"
+    assert data["total_qty"] == 10
+    assert data["invoice_number"] == "INV-2026-001"
+    assert len(data["items"]) == 1
+    assert data["items"][0]["category"] == "Bola Lampu"
