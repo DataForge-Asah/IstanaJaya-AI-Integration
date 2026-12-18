@@ -381,3 +381,12 @@ def extract_receipt(
 # ============================================================
 # 10. END OF UNIFIED AI SERVICE
 # ============================================================
+if __name__ == "__main__":
+    import gradio as gr
+    import uvicorn
+
+    with gr.Blocks(title="Istana Jaya AI Service") as demo:
+        gr.Markdown("# Istana Jaya AI Service\nStatus: **Running** (`POST /extract-receipt`, `GET /health`).")
+
+    mounted_app = gr.mount_gradio_app(app, demo, path="/ui")
+    uvicorn.run(mounted_app, host="0.0.0.0", port=int(os.getenv("PORT", "7860")))
