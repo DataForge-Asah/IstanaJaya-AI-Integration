@@ -151,3 +151,8 @@ Service AI berjalan 24/7 menggunakan `Dockerfile` (`python:3.13-slim`, `--worker
 - `PORT=8001`
 - `GEMINI_API_KEY=<GEMINI_API_KEY>`
 - `GEMINI_MODEL=gemini-2.5-flash`
+
+### 4.3 Tautan Model ML (`model_kategori_barang.joblib`)
+- **Tautan Unduh Model (Google Drive):** `<ISI_LINK_GOOGLE_DRIVE_MODEL_ML>`
+- **Akses Penilai:** Pastikan folder/file Google Drive tersebut sudah diberikan akses *Viewer/Download* ke akun **`capstone@student.devacademy.id`**.
+- **Cara Memuat Model:** Simpan file `model_kategori_barang.joblib` di root folder `IstanaJaya_AI_Integration/` (sejajar dengan `app.py`), lalu jalankan `app.py` — model akan otomatis dimuat oleh `joblib.load()`.
